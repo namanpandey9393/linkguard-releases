@@ -1,10 +1,10 @@
 {
-    "schemaVersion":  1,
-    "version":  "1.0.0",
-    "buildNumber":  1,
-    "releaseDate":  "2026-11-10T00:00:00Z",
-    "releaseNotes":  "Initial public release of LinkGuard. Includes offline URL assessment, QR and screenshot scanning, scan history, local reports, trusted domains, floating security panel, backup and restore, four themes and five languages. Live threat intelligence is not connected.",
-    "apkUrl":  "https://github.com/namanpandey9393/linkguard-releases/releases/download/v1.0.0/LinkGuard-v1.0.0.apk",
-    "sha256":  "ef570c00cdc08e669c5e839d517e89d98b478f77faf6344a2fccfe499bec731a",
-    "minimumSupportedVersion":  "1.0.0"
+  "schemaVersion": 1,
+  "version": "1.1.0",
+  "buildNumber": 2,
+  "releaseDate": "2026-11-16T14:57:57Z",
+  "releaseNotes": "LinkGuard V1.1.0 update. Redesigned with Material 3 bottom navigation, restored floating edge handle for GitHub distribution, and offline URL heuristic threat protection.",
+  "apkUrl": "https://github.com/namanpandey9393/linkguard-releases/releases/download/v1.1.0/LinkGuard-v1.1.0.apk",
+  "sha256": "12cfdf1d630146e56bb3c865031ec95c7f54ea179d7731644c25467a83b5844e",
+  "minimumSupportedVersion": "1.0.0"
 }
