@@ -1,10 +1,10 @@
 {
-  "schemaVersion": 1,
-  "version": "1.1.0",
-  "buildNumber": 2,
-  "releaseDate": "2026-11-16T14:57:57Z",
-  "releaseNotes": "LinkGuard V1.1.0 update. Redesigned with Material 3 bottom navigation, restored floating edge handle for GitHub distribution, and offline URL heuristic threat protection.",
-  "apkUrl": "https://github.com/namanpandey9393/linkguard-releases/releases/download/v1.1.0/LinkGuard-v1.1.0.apk",
-  "sha256": "12cfdf1d630146e56bb3c865031ec95c7f54ea179d7731644c25467a83b5844e",
-  "minimumSupportedVersion": "1.0.0"
+    "schemaVersion":  1,
+    "version":  "1.1.1",
+    "buildNumber":  3,
+    "releaseDate":  "2026-11-27T18:05:18Z",
+    "releaseNotes":  "LinkGuard V1.1.1 update. Improves screen capture and QR/OCR detection reliability, adds startup update alerts with dismissal controls and minimum-version checks, and expands 5-language localization.",
+    "apkUrl":  "https://github.com/namanpandey9393/linkguard-releases/releases/download/v1.1.1/LinkGuard-v1.1.1.apk",
+    "sha256":  "f8280afe1b56015020d96851941c49518dc9deb5ec98c4d4bd78ab41ad374876",
+    "minimumSupportedVersion":  "1.0.0"
 }
