@@ -1,10 +1,10 @@
 {
-    "schemaVersion":  1,
-    "version":  "1.1.1",
-    "buildNumber":  3,
-    "releaseDate":  "2026-11-27T18:05:18Z",
-    "releaseNotes":  "LinkGuard V1.1.1 update. Improves screen capture and QR/OCR detection reliability, adds startup update alerts with dismissal controls and minimum-version checks, and expands 5-language localization.",
-    "apkUrl":  "https://github.com/namanpandey9393/linkguard-releases/releases/download/v1.1.1/LinkGuard-v1.1.1.apk",
-    "sha256":  "f8280afe1b56015020d96851941c49518dc9deb5ec98c4d4bd78ab41ad374876",
-    "minimumSupportedVersion":  "1.0.0"
+  "schemaVersion": 1,
+  "version": "1.2.0",
+  "buildNumber": 4,
+  "releaseDate": "2026-12-30T15:46:35Z",
+  "releaseNotes": "LinkGuard V1.2.0 adds AES-256-GCM encryption for Scam Evidence Kit records and attachments, stronger layered suspicious-link detection, improved Indian and international domain recognition, Cyber Bites language fallback improvements, PDF export reliability fixes, and accessibility refinements.",
+  "apkUrl": "https://github.com/namanpandey9393/linkguard-releases/releases/download/v1.2.0/app-github-release.apk",
+  "sha256": "62b5ab29153b4a77cd347fde3a393c37340a3d013ff50e596d196d4423367583",
+  "minimumSupportedVersion": "1.0.0"
 }
