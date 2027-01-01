@@ -1,10 +1,10 @@
 {
-  "schemaVersion": 1,
-  "version": "1.2.0",
-  "buildNumber": 4,
-  "releaseDate": "2026-12-30T15:46:35Z",
-  "releaseNotes": "LinkGuard V1.2.0 adds AES-256-GCM encryption for Scam Evidence Kit records and attachments, stronger layered suspicious-link detection, improved Indian and international domain recognition, Cyber Bites language fallback improvements, PDF export reliability fixes, and accessibility refinements.",
-  "apkUrl": "https://github.com/namanpandey9393/linkguard-releases/releases/download/v1.2.0/app-github-release.apk",
-  "sha256": "62b5ab29153b4a77cd347fde3a393c37340a3d013ff50e596d196d4423367583",
-  "minimumSupportedVersion": "1.0.0"
+    "schemaVersion":  1,
+    "version":  "1.4.3",
+    "buildNumber":  13,
+    "releaseDate":  "2027-01-01T05:46:42Z",
+    "releaseNotes":  "LinkGuard V1.4.3 adds Live Website Intelligence, APK Security Scanner, Remote Access Risk Guard, Scam Link Relationship Graph, Cyber Bites 2.0 with live 5-language reload, refined Result Screen and Floating Handle popup (including auto-hide keyboard on Inspect URL), and Android security hardening.",
+    "apkUrl":  "https://github.com/namanpandey9393/linkguard-releases/releases/download/v1.4.3/app-github-release.apk",
+    "sha256":  "6b7b83efec1e1a25fe505c48e08fdac10d59a904b2e50f6432e1a7f0f479bc83",
+    "minimumSupportedVersion":  "1.0.0"
 }
